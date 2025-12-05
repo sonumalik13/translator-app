@@ -1,0 +1,350 @@
+/*
+*{
+  padding: 0;
+  margin: 0;
+  font-family: 'Poppins',sans-serif;
+
+}
+body{
+  background-color: rgb(8, 141, 63);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container{
+  max-width: 700px;
+  width: 100%;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 12px #000;  
+}
+textarea{
+  height: 250px;
+  border: none;
+  outline: none;
+  width: 100%;
+  resize: none;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+.to-text{
+  border-left: 1px solid #ccc;
+  border-radius: 0px 10px 0px 0px ;
+}
+.controls,li{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+.controls .row .icons i{
+  width: 40px;
+  font-size: 18px;
+  color: #b7b7b7;
+  justify-content: center;
+}
+.controls .row.from.icons{
+  padding-right: 15px;
+  border-right: 1px solid red;
+}
+.controls .row .to .icons{
+    padding-left: 15px;
+    border-left: 1px solid red;
+}
+.wrapper{
+  border: 1px solid #ccc;
+  border-radius: 10px;
+
+}
+.text-input{
+  border-bottom: 1px solid #ccc;
+  display: flex;
+}
+select{
+  border:none;
+  outline: none;
+  font-size: 18px;
+  padding: 18px;
+  margin: 0px 15px 0px 15px;
+}
+button  {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: rgb(8, 141, 63);;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 18px;
+  border-radius: 5px;
+}
+*/
+
+
+
+/* Reset and Base */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #08903f, #00b894);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  max-width: 700px;
+  width: 100%;
+  padding: 30px;
+  background: #ffffffdd; /* semi-transparent white for subtle glow */
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* Textareas */
+textarea {
+  height: 250px;
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  resize: none;
+  background: #f0f5f1;
+  box-shadow: inset 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+textarea:focus {
+  background: #e1f0e7;
+  box-shadow: inset 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Specific To-Text Styling */
+.to-text {
+  border-left: 1px solid #ccc;
+  border-radius: 0 12px 12px 0;
+}
+
+/* Wrapper and Input Section */
+.wrapper {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.text-input {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* Controls */
+.controls, li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.controls .row .icons i {
+  width: 40px;
+  font-size: 18px;
+  color: #6c757d;
+  display: flex;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.controls .row .icons i:hover {
+  color: #08903f;
+  transform: scale(1.2);
+}
+
+/* Select Dropdowns */
+select {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: #f0f5f1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+select:hover {
+  background: #e1f0e7;
+}
+
+/* Exchange and Icon Styling */
+.controls .exchange {
+  font-size: 24px;
+  color: #08903f;
+  transition: all 0.3s ease;
+}
+
+.controls .exchange:hover {
+  transform: rotate(180deg) scale(1.2);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #08903f, #00b894);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00b894, #08903f);
+  transform: scale(1.03);
+}
+
+button:disabled {
+  background: #7bd19c;
+  cursor: not-allowed;
+}
+
+
+
+
+
+
+
+/* Colorful Translator Styles */
+
+/* body {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    font-family: 'Poppins', sans-serif;
+}
+
+.wrapper {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background: linear-gradient(145deg, #ffecd2, #fcb69f);
+    border-radius: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.text-input {
+    display: flex;
+    gap: 15px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    font-size: 1rem;
+    resize: none;
+    transition: all 0.3s ease;
+    background: #fff8f0;
+    box-shadow: inset 0 4px 6px rgba(0,0,0,0.1);
+}
+
+textarea:focus {
+    outline: none;
+    box-shadow: inset 0 4px 10px rgba(0,0,0,0.2);
+    background: #fff2e8;
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.row select {
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 1px solid #fcb69f;
+    font-size: 1rem;
+    background: #fff;
+    cursor: pointer;
+}
+
+.icons i {
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #ff6b81;
+    margin-left: 8px;
+    transition: all 0.3s ease;
+}
+
+.icons i:hover {
+    color: #ff4757;
+    transform: scale(1.3);
+}
+
+.exchange {
+    font-size: 2rem;
+    cursor: pointer;
+    color: #1e90ff;
+    transition: all 0.3s ease;
+}
+
+.exchange:hover {
+    transform: rotate(180deg) scale(1.2);
+}
+
+button {
+    display: block;
+    margin: 20px auto 0 auto; /* center the button */
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #ff6b6b, #ffb347);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: linear-gradient(90deg, #ff4757, #ff9a3c);
+    transform: scale(1.05);
+}
+
+button:disabled {
+    background: #ffd3b6;
+    cursor: not-allowed;
+} */
+
